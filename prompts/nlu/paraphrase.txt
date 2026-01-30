@@ -1,0 +1,6 @@
+Hai câu sau có cùng nghĩa hay không?
+
+Câu 1: {s1}
+Câu 2: {s2}
+
+Chỉ trả lời một từ: CÓ hoặc KHÔNG.

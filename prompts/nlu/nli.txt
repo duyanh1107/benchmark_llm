@@ -1,0 +1,7 @@
+Xác định mối quan hệ giữa hai câu sau:
+
+Tiền đề: {premise}
+Giả thuyết: {hypothesis}
+
+Chỉ trả lời một trong ba nhãn:
+ENTAILMENT, CONTRADICTION, hoặc NEUTRAL.

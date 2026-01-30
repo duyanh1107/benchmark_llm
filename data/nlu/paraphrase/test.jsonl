@@ -1,0 +1,10 @@
+{"id": 1, "sentence1": "Giá xăng hôm nay tăng mạnh.", "sentence2": "Hôm nay giá nhiên liệu tăng đáng kể.", "label": "yes"}
+{"id": 2, "sentence1": "Trời hôm nay rất nóng.", "sentence2": "Hôm nay trời mưa nhiều.", "label": "no"}
+{"id": 3, "sentence1": "Giá vé máy bay trong dịp lễ tăng cao.", "sentence2": "Vé máy bay vào kỳ nghỉ lễ có giá cao hơn bình thường.", "label": "yes"}
+{"id": 4, "sentence1": "Anh ấy đến công ty rất sớm.", "sentence2": "Anh ấy đến công ty muộn.", "label": "no"}
+{"id": 5, "sentence1": "Trời hôm nay nhiều mây và có gió nhẹ.", "sentence2": "Hôm nay thời tiết có mây và gió không mạnh.", "label": "yes"}
+{"id": 6, "sentence1": "Cô ấy không đồng ý với quyết định đó.", "sentence2": "Cô ấy phản đối quyết định đó.", "label": "yes"}
+{"id": 7, "sentence1": "Cuộc họp bị hoãn sang tuần sau.", "sentence2": "Cuộc họp được tổ chức sớm hơn dự kiến.", "label": "no"}
+{"id": 8, "sentence1": "Anh ta chỉ đọc tài liệu mà không ghi chú gì.", "sentence2": "Anh ta vừa đọc tài liệu vừa ghi chú.", "label": "no"}
+{"id": 9, "sentence1": "Doanh thu quý này giảm so với quý trước.", "sentence2": "Doanh thu quý này thấp hơn quý trước.", "label": "yes"}
+{"id": 10, "sentence1": "Cô giáo yêu cầu học sinh nộp bài đúng hạn.", "sentence2": "Cô giáo cho phép học sinh nộp bài trễ.", "label": "no"}

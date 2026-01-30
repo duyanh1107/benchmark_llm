@@ -1,0 +1,12 @@
+{"id": 1, "premise": "Anh Nam mua một chiếc xe mới.", "hypothesis": "Anh Nam đã mua xe.", "label": "entailment"}
+{"id": 2, "premise": "Cô ấy đang ngủ.", "hypothesis": "Cô ấy đang làm việc.", "label": "contradiction"}
+{"id": 3, "premise": "Trời có thể sẽ mưa.", "hypothesis": "Trời đang mưa.", "label": "neutral"}
+{"id": 4, "premise": "Anh Minh đã mua một chiếc điện thoại mới hôm qua.", "hypothesis": "Anh Minh đã mua điện thoại.", "label": "entailment"}
+{"id": 5, "premise": "Cô ấy đang làm việc tại nhà vào buổi sáng.", "hypothesis": "Cô ấy đang nghỉ ngơi vào buổi sáng.", "label": "contradiction"}
+{"id": 6, "premise": "Trời hôm nay có thể sẽ mưa vào chiều tối.", "hypothesis": "Chiều nay chắc chắn trời mưa.", "label": "neutral"}
+{"id": 7, "premise": "Cuộc họp được tổ chức vào lúc 9 giờ sáng.", "hypothesis": "Cuộc họp bắt đầu trước 10 giờ.", "label": "entailment"}
+{"id": 8, "premise": "Anh Nam không tham gia buổi đào tạo.", "hypothesis": "Anh Nam có mặt trong buổi đào tạo.", "label": "contradiction"}
+{"id": 9, "premise": "Cửa hàng mở cửa từ thứ Hai đến thứ Sáu.", "hypothesis": "Cửa hàng mở cửa vào cuối tuần.", "label": "neutral"}
+{"id": 10, "premise": "Cô Lan đã hoàn thành bài báo cáo.", "hypothesis": "Bài báo cáo của cô Lan đã xong.", "label": "entailment"}
+{"id": 11, "premise": "Anh ấy thường đi làm bằng xe máy.", "hypothesis": "Hôm nay anh ấy đi làm bằng xe máy.", "label": "neutral"}
+{"id": 12, "premise": "Sinh viên phải nộp bài trước hạn chót.", "hypothesis": "Sinh viên có thể nộp bài sau hạn chót.", "label": "contradiction"}
